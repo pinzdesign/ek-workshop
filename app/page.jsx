@@ -39,12 +39,12 @@ export default function Home() {
               <div className="flex flex-wrap gap-3">
                 <Button variant="default">Default</Button>
                 {/* TODO: Uncomment these after adding variants in button.jsx */}
-                {/* <Button variant="secondary">Secondary</Button> */}
-                {/* <Button variant="success">Success</Button> */}
-                {/* <Button variant="danger">Danger</Button> */}
-                {/* <Button variant="outline">Outline</Button> */}
-                {/* <Button variant="ghost">Ghost</Button> */}
-                {/* <Button variant="link">Link</Button> */}
+                { <Button variant="secondary">Secondary</Button> }
+                { <Button variant="success">Success</Button> }
+                { <Button variant="danger">Danger</Button> }
+                { <Button variant="outline">Outline</Button> }
+                { <Button variant="ghost">Ghost</Button> }
+                { <Button variant="link">Link</Button> }
               </div>
             </CardContent>
             <CardFooter>

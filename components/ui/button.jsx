@@ -8,6 +8,12 @@ const buttonVariants = cva(
     variants: {
       variant: {
         default: "bg-primary text-primary-foreground hover:bg-primary/90",
+        secondary: "bg-secondary text-secondary-foreground hover:bg-secondary/90",
+        success: "bg-success text-success-foreground hover:bg-success/90",
+        danger: "bg-destructive text-destructive-foreground hover:bg-destructive/90",
+        outline: "bg-accent text-accent-foreground hover:bg-accent/90 border-solid border-2 hover:border-black",
+        ghost: "bg-muted text-muted-foreground hover:bg-muted/90",
+        link: "text-primary",
         // Workshop Task 1: Add your variants here.
         // Goal: Expand the API so this Button is reusable across contexts.
         // Start with one variant, test it in app/page.jsx, then add the rest.
